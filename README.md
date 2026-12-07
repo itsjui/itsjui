@@ -16,6 +16,17 @@ Crio fluxos, integrações e ferramentas internas que conectam APIs, bancos de d
 
 ## Tecnologias
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-007C6E?style=flat-square&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-D94763?style=flat-square&logo=n8n&logoColor=white)
+![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-416900?style=flat-square&logo=nvidia&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-A94727?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-34363D?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A8?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-197653?style=flat-square&logo=supabase&logoColor=white)
+
 - **Desenvolvimento:** Python, FastAPI, JavaScript, HTML, CSS, APIs REST e Git.
 - **Automação e IA:** n8n, agentes de IA, RAG, MCP, Claude Code e Codex.
 - **Dados e integrações:** SQL, PostgreSQL, Supabase, BigQuery, SAP e CRM.
